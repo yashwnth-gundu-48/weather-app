@@ -1,0 +1,123 @@
+body {
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: arial,sans-serif;
+    margin: 0px;
+    box-sizing: border-box;
+}
+* {
+    box-sizing: border-box;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+}
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 16px;
+    color: #cde5b1;
+}
+#search-section {
+    text-align: center;
+    margin: 10px auto;
+    padding: 20px;
+}
+#cityInput {
+    padding: 12px;
+    width: 250px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    /* width: 100%; */
+}
+#searchBtn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #38bdf8;
+    color: 	#0f172a;
+    cursor: pointer;
+    font-size: 16px;
+    /* margin-top: 10px; */
+}
+#weatherContainer {
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: 	#1e293b;
+    border-radius: 15px;
+    text-align: center;
+    /* width: 90%; */
+}
+#cityName {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+#temperature {
+    font-size: 42px;
+    margin: 10px 0;
+}
+#weatherDescription {
+    font-size: 18px;
+    color: 	#cbd5e1;
+}
+
+#feelsLike, #humidity, #windSpeed {
+    font-size: 16px;
+    color: #cbd5e1;
+    margin: 10px 0;
+}
+
+#forecastSection {
+    text-align: center;
+    margin: 40px 20px;
+    padding: 20px;
+}
+
+#forecastSection h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+#forecastContainer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.forecast-card {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    width: 150px;
+    text-align: center;
+}
+
+
+@media (max-width: 600px) {
+    #cityInput {
+        width: 100%;
+        
+    }
+    #searchBtn {
+        margin-top: 10px;
+    }
+    #weatherContainer {
+        width: 90%;
+        padding: 20px;
+    }
+    
+
+}
